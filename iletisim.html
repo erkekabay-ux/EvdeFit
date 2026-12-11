@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Özel Program Talebi | EvdeFit</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="EvdeFit Logo" class="logo-img">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hareketler.html">Hareketler</a></li>
+                <li><a href="programlar.html">Haftalık Program</a></li>
+                <li><a href="iletisim.html" class="aktif">Özel Program Talebi</a></li>
+                <li><a href="beslenme.html">Beslenme</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <div class="form-kutusu">
+                <h1 style="margin-bottom: 0.4rem;">Kişisel Program Talebi</h1>
+                <p style="margin-bottom: 1.5rem; color: var(--metin-gri); font-size: 0.92rem;">Fiziksel bilgilerini ve hedefini yaz, sana özel ekipmansız ev antrenmanı planı gönderelim.</p>
+
+                <form id="talep-formu" novalidate>
+                    <div class="form-grup">
+                        <label for="adSoyad">Adınız Soyadınız *</label>
+                        <input type="text" id="adSoyad" placeholder="Örn: Ahmet Yılmaz">
+                    </div>
+
+                    <div class="form-grup">
+                        <label for="eposta">E-posta Adresiniz *</label>
+                        <input type="email" id="eposta" placeholder="ornek@mail.com">
+                    </div>
+
+                    <div class="form-grup">
+                        <label for="cinsiyet">Cinsiyetiniz *</label>
+                        <select id="cinsiyet">
+                            <option value="">-- Cinsiyet Seçiniz --</option>
+                            <option value="erkek">Erkek</option>
+                            <option value="kadin">Kadın</option>
+                        </select>
+                    </div>
+
+                    
+                    <div class="form-ikili">
+                        <div class="form-grup">
+                            <label for="boy">Boyunuz (cm) *</label>
+                            <input type="number" id="boy" min="120" max="230" placeholder="Örn: 178">
+                        </div>
+                        <div class="form-grup">
+                            <label for="kilo">Kilonuz (kg) *</label>
+                            <input type="number" id="kilo" min="35" max="220" placeholder="Örn: 75">
+                        </div>
+                    </div>
+
+                    <div class="form-grup">
+                        <label for="hedef">Ana Hedefiniz *</label>
+                        <select id="hedef">
+                            <option value="">-- Hedef Seçiniz --</option>
+                            <option value="kilo-verme">Yağ Yakımı ve Kilo Verme</option>
+                            <option value="kas-gelisimi">Kas Kütlesi ve Güç Artışı</option>
+                            <option value="kondisyon">Genel Kondisyon ve Esneklik</option>
+                        </select>
+                    </div>
+
+                    <div class="form-grup">
+                        <label for="mesaj">Ek Notunuz (Sakatlık durumu vb.) *</label>
+                        <textarea id="mesaj" rows="4" placeholder="Günde kaç dakika ayırabileceğinizi yazabilirsiniz..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%;">Talebi Gönder</button>
+                </form>
+
+                
+                <div id="form-mesaj" class="mesaj-kutusu"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EvdeFit - Web Programlama Dersi Final Projesi</p>
+    </footer>
+
+    <script src="js/js.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haftalık Programlar | EvdeFit</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="EvdeFit Logo" class="logo-img">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hareketler.html">Hareketler</a></li>
+                <li><a href="programlar.html" class="aktif">Haftalık Program</a></li>
+                <li><a href="beslenme.html">Beslenme</a></li>
+                <li><a href="iletisim.html">Özel Program Talebi</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1 style="margin-bottom: 0.5rem; text-transform: uppercase;">Kişisel Haftalık Antrenman Planı</h1>
+            <p style="margin-bottom: 1.5rem; color: var(--metin-gri);">Cinsiyet, boy, kilo, zorluk seviyesi ve odaklanmak istediğin bölgeyi seç; sana özel 7 günlük ekipmansız antrenman çizelgeni anında oluşturalım.</p>
+
+           
+            <div class="form-kutusu" style="max-width: 800px; margin-bottom: 2rem;">
+                <form id="program-formu" novalidate>
+                    <div class="form-ikili">
+                        <div class="form-grup">
+                            <label for="prog-cinsiyet">Cinsiyetiniz *</label>
+                            <select id="prog-cinsiyet">
+                                <option value="">-- Seçiniz --</option>
+                                <option value="erkek">Erkek</option>
+                                <option value="kadin">Kadın</option>
+                            </select>
+                        </div>
+                        <div class="form-grup">
+                            <label for="prog-bolge">Odak Bölge Seçimi *</label>
+                            <select id="prog-bolge">
+                                <option value="tumu" selected>Tümü (Tüm Vücut Dengeli)</option>
+                                <option value="kol">Kol & Göğüs Odaklı</option>
+                                <option value="karin">Karın (Core) Odaklı</option>
+                                <option value="bacak">Bacak & Kalça Odaklı</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-ikili">
+                        <div class="form-grup">
+                            <label for="prog-boy">Boyunuz (cm) *</label>
+                            <input type="number" id="prog-boy" min="120" max="230" placeholder="Örn: 178">
+                        </div>
+                        <div class="form-grup">
+                            <label for="prog-kilo">Kilonuz (kg) *</label>
+                            <input type="number" id="prog-kilo" min="35" max="220" placeholder="Örn: 80">
+                        </div>
+                    </div>
+
+                    <div class="form-grup">
+                        <label for="prog-seviye">Antrenman Zorluk Seviyesi *</label>
+                        <select id="prog-seviye">
+                            <option value="kolay">Kolay (Başlangıç)</option>
+                            <option value="orta" selected>Orta Seviye</option>
+                            <option value="zor">Zor (İleri Seviye)</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%;">Haftalık Programımı Oluştur</button>
+                </form>
+
+                <div id="program-hata" class="mesaj-kutusu hata"></div>
+            </div>
+
+            
+            <div id="seviye-secici-bar" class="filtre-grubu" style="justify-content: flex-start; margin-bottom: 1.5rem; display: none;">
+                <button type="button" class="filtre-btn" id="btn-kolay" onclick="hizliSeviyeDegistir('kolay')">Kolay (Başlangıç)</button>
+                <button type="button" class="filtre-btn" id="btn-orta" onclick="hizliSeviyeDegistir('orta')">Orta Seviye</button>
+                <button type="button" class="filtre-btn" id="btn-zor" onclick="hizliSeviyeDegistir('zor')">Zor (İleri Seviye)</button>
+            </div>
+
+          
+            <div id="program-sonuc"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EvdeFit - Web Programlama Dersi Final Projesi</p>
+    </footer>
+
+    <script src="js/js.js"></script>
+</body>
+</html>

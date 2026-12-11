@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beslenme & Diyet Planı | EvdeFit</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="EvdeFit Logo" class="logo-img">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="hareketler.html">Hareketler</a></li>
+                <li><a href="programlar.html">Haftalık Program</a></li>
+                <li><a href="beslenme.html" class="aktif">Beslenme</a></li>
+                <li><a href="iletisim.html">Özel Program Talebi</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1 style="margin-bottom: 0.5rem; text-transform: uppercase;">Kişisel Beslenme & Diyet Planlayıcı</h1>
+            <p style="margin-bottom: 1.5rem; color: var(--metin-gri);">Cinsiyet, boy, mevcut kilo ve ulaşmak istediğin hedef kiloyu gir; metabolizmana uygun günlük kalori hedefini ve 7 günlük örnek beslenme çizelgeni anında oluşturalım.</p>
+
+            <div class="form-kutusu" style="max-width: 750px; margin-bottom: 2.5rem;">
+                <form id="beslenme-formu" novalidate>
+                    <div class="form-ikili">
+                        <div class="form-grup">
+                            <label for="diyet-cinsiyet">Cinsiyetiniz *</label>
+                            <select id="diyet-cinsiyet">
+                                <option value="">-- Seçiniz --</option>
+                                <option value="erkek">Erkek</option>
+                                <option value="kadin">Kadın</option>
+                            </select>
+                        </div>
+                        <div class="form-grup">
+                            <label for="diyet-boy">Boyunuz (cm) *</label>
+                            <input type="number" id="diyet-boy" min="120" max="230" placeholder="Örn: 178">
+                        </div>
+                    </div>
+
+                    <div class="form-ikili">
+                        <div class="form-grup">
+                            <label for="diyet-kilo">Mevcut Kilonuz (kg) *</label>
+                            <input type="number" id="diyet-kilo" min="35" max="220" placeholder="Örn: 85">
+                        </div>
+                        <div class="form-grup">
+                            <label for="diyet-hedef-kilo">Hedef Kilonuz (kg) *</label>
+                            <input type="number" id="diyet-hedef-kilo" min="35" max="220" placeholder="Örn: 76">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%;">Haftalık Diyet Programımı Oluştur</button>
+                </form>
+
+                <div id="diyet-hata" class="mesaj-kutusu hata"></div>
+            </div>
+
+           
+            <div id="diyet-sonuc"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EvdeFit - Web Programlama Dersi Final Projesi</p>
+    </footer>
+
+    <script src="js/js.js"></script>
+</body>
+</html>

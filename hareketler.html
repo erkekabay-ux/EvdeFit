@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EvdeFit | Ekipmansız Evde Spor Rehberi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+       <a href="index.html" class="logo">
+    <img src="images/logo.png" alt="EvdeFit Logo" class="logo-img">
+  
+        </a>
+        <nav>
+            <ul>
+    <li><a href="index.html">Ana Sayfa</a></li>
+    <li><a href="hareketler.html" class="aktif">Hareketler</a></li>
+    <li><a href="programlar.html">Haftalık Program</a></li>
+    <li><a href="iletisim.html">Özel Program Talebi</a></li>
+    <li><a href="beslenme.html">Beslenme</a></li>
+</ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Spor Salonu Yok, Bahane Yok!</h1>
+            <p>Evde hiçbir ekipman kullanmadan kol, karın ve bacak kaslarını güçlendir. Bölgeni seç ve hemen başla.</p>
+            <a href="programlar.html" class="btn">Haftalık Programını Oluştur</a>
+        </section>
+
+        <section>
+            <h2 style="text-align: center; margin-bottom: 1rem;">Ekipmansız Egzersiz Kütüphanesi</h2>
+            
+          
+            <div class="filtre-grubu">
+                <button class="filtre-btn secili" onclick="hareketleriFiltrele('tumu', this)">Tümü</button>
+                <button class="filtre-btn" onclick="hareketleriFiltrele('kol', this)">Kol & Göğüs</button>
+                <button class="filtre-btn" onclick="hareketleriFiltrele('karin', this)">Karın (Core)</button>
+                <button class="filtre-btn" onclick="hareketleriFiltrele('bacak', this)">Bacak & Kalça</button>
+            </div>
+
+           
+            <div id="hareket-listesi" class="kart-grid"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EvdeFit - Web Programlama Dersi Final Projesi</p>
+    </footer>
+
+    <script src="js/js.js"></script>
+</body>
+</html>
